@@ -4,7 +4,7 @@ This error message is shown when no exchange rates were found in the extensions 
 
 # Why does it happen?
 
-Normally, new exchange rates are fetched at regular intervals and stored in the extension's storage. If the service from which we retrieve the exchange rates is down, this operation will fail and the old rates remain in storage. Thus, you'd only see this error if the very first fetch event failed. All subsequent failures would merely result in outdated data (see TODO_LINK_HERE).
+Normally, new exchange rates are fetched at regular intervals and stored in the extension's storage. If the service from which we retrieve the exchange rates is down, this operation will fail and the old rates remain in storage. Thus, you'd only see this error if the very first fetch event failed. All subsequent failures would merely result in outdated data (see [outdated rates](./Outdated-rates)).
 
 Note that it may also be caused if saving the results to storage failed (e.g. if out of memory), but this is highly unlikely.
 
