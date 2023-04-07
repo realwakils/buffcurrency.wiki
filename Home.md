@@ -1,0 +1,1 @@
+This wiki will be used to document some error messages the extension may show as well as how the extension works.
